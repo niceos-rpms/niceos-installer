@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "niceos-installer-2.4.tar.gz",
+      "gost12": "b7f8ffc1f3902c15a35b07e66ccf705e2b01cc91291ec50f3345a3cc78408b15",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "niceos-installer-2.4.tar.gz",
+      "remote_url": null,
+      "sha256": "0a4d6c7bce49c7347ddd28b467340531f4c2c0695eaaf3875905d9846ef94095",
+      "size": 143093,
+      "token": "niceos-installer-2.4.tar.gz",
+      "wanted": "niceos-installer-2.4.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "niceos-installer",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.4-1",
+    "name": "niceos-installer",
+    "release": "1",
+    "version": "2.4"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "niceos-installer.spec",
+    "gost12": "48e6b84f23b5bf9bc2d5a112e401dbd933445e9394e013a299df47ee6a9084ea",
+    "preprocessed_sha256": "b2ab1b25760a745478529aa9912459c5e88c634e7efb9f37bcdb947d3bf81e77",
+    "sha256": "522f46343b2e04be12208d200c09f222de5b7d097781254d2a84dc9cc50cb992"
+  }
+}
